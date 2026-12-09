@@ -482,4 +482,162 @@ if ($generate && isset($reportTypes[$reportType])) {
 require_once __DIR__ . "/includes/header.php";
 
 ?>
+<style>
+.report-section {
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    border: 1px solid #e5e7eb;
+}
+
+.report-form {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(160px, 1fr));
+    gap: 15px;
+    align-items: end;
+}
+
+.report-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.report-form select,
+.report-form input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+}
+
+.report-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.report-table th,
+.report-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.report-table th {
+    background: #f3f4f6;
+    font-weight: 600;
+}
+
+.report-table tr:hover {
+    background: #f9fafb;
+}
+
+.report-info {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.report-count {
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+.report-button {
+    border: none;
+    cursor: pointer;
+    padding: 11px 18px;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.generate-button {
+    background: #2563eb;
+    color: white;
+}
+
+.export-button {
+    background: #15803d;
+    color: white;
+}
+
+.print-button {
+    background: #475569;
+    color: white;
+}
+
+@media (max-width: 750px) {
+    .report-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+    header,
+    nav,
+    .report-form,
+    .report-actions,
+    .no-print {
+        display: none !important;
+    }
+
+    .report-section {
+        border: none;
+    }
+
+    body {
+        background: white;
+    }
+}
+</style>
+
+<div class="report-section">
+    <h2>Generate Report</h2>
+    <p>Select a report category and date range to generate a report.</p>
+
+    <form method="GET" class="report-form">
+        <div>
+            <label for="report_type">Report Type</label>
+            <select name="report_type" id="report_type" required>
+                <?php foreach ($reportTypes as $value => $label): ?>
+                    <option value="<?= htmlspecialchars($value) ?>" <?= $reportType === $value ? "selected" : "" ?>>
+                        <?= htmlspecialchars($label) ?>
+                    </option>
+                <?php endforeach; ?>
+            </select>
+        </div>
+
+        <div>
+            <label for="date_from">From Date</label>
+            <input type="date" name="date_from" id="date_from" value="<?= htmlspecialchars($dateFrom) ?>" <?= $reportType === "services" ? "disabled" : "" ?>>
+        </div>
+
+        <div>
+            <label for="date_to">To Date</label>
+            <input type="date" name="date_to" id="date_to" value="<?= htmlspecialchars($dateTo) ?>" <?= $reportType === "services" ? "disabled" : "" ?>>
+        </div>
+
+        <div class="report-actions">
+            <button type="submit" name="generate" value="1" class="report-button generate-button">
+                Generate Report
+            </button>
+        </div>
+    </form>
+
+    <p class="report-info">
+        Date filters apply to the relevant date field for each report.
+        The AI Services Report does not use date filters.
+    </p>
+</div>
+
 
