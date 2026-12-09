@@ -1,7 +1,7 @@
 USE AIFreelanceServicesdb;
 GO
 
--- View: Admin Dashboard Statistics
+
 CREATE OR ALTER VIEW vw_AdminDashboardStats AS
 SELECT 
     (SELECT COUNT(*) FROM Freelancer) AS TotalFreelancers,
@@ -12,7 +12,7 @@ SELECT
     (SELECT COUNT(*) FROM Complaint WHERE Complaint_Status IN ('Pending', 'Under Review')) AS OpenComplaints;
 GO
 
--- View: Admin Client List with Project Counts
+
 CREATE OR ALTER VIEW vw_AdminClientList AS
 SELECT 
     c.*,
@@ -20,7 +20,7 @@ SELECT
 FROM Client c;
 GO
 
--- View: Admin Freelancer List with Skills and Project Counts
+
 CREATE OR ALTER VIEW vw_AdminFreelancerList AS
 SELECT 
     f.*,
@@ -29,7 +29,7 @@ SELECT
 FROM Freelancer f;
 GO
 
--- View: Admin Project List Summary
+
 CREATE OR ALTER VIEW vw_AdminProjectSummary AS
 SELECT 
     p.Project_ID,
@@ -49,7 +49,7 @@ FROM Project p
 JOIN Client c ON c.Client_ID = p.Client_ID;
 GO
 
--- View: Admin Service Usage
+
 CREATE OR ALTER VIEW vw_AdminServiceUsage AS
 SELECT 
     t.*,
@@ -57,7 +57,7 @@ SELECT
 FROM AI_Service t;
 GO
 
--- View: Admin Skill Usage
+
 CREATE OR ALTER VIEW vw_AdminSkillUsage AS
 SELECT 
     t.*,
@@ -65,7 +65,7 @@ SELECT
 FROM AI_Skill t;
 GO
 
--- View: Admin Reviews List
+
 CREATE OR ALTER VIEW vw_AdminReviewsList AS
 SELECT 
     r.*,
@@ -80,7 +80,7 @@ JOIN Client c ON c.Client_ID = pr.Client_ID;
 GO
 
 
--- Function: Get Freelancer Average Rating
+
 CREATE OR ALTER FUNCTION dbo.fn_GetFreelancerAverageRating (@FreelancerID INT)
 RETURNS FLOAT
 AS
@@ -95,7 +95,7 @@ BEGIN
 END;
 GO
 
--- Procedure: Add Admin Account
+
 CREATE OR ALTER PROCEDURE sp_Admin_AddAdmin
     @FullName VARCHAR(100),
     @Email VARCHAR(100),
@@ -118,7 +118,7 @@ BEGIN
 END;
 GO
 
--- Procedure: Delete Admin Account
+
 CREATE OR ALTER PROCEDURE sp_Admin_DeleteAdmin
     @AdminID INT,
     @CurrentAdminID INT
@@ -142,7 +142,7 @@ BEGIN
 END;
 GO
 
--- Procedure: Delete Client
+
 CREATE OR ALTER PROCEDURE sp_Admin_DeleteClient
     @ClientID INT
 AS
@@ -159,7 +159,7 @@ BEGIN
 END;
 GO
 
--- Procedure: Delete Freelancer
+
 CREATE OR ALTER PROCEDURE sp_Admin_DeleteFreelancer
     @FreelancerID INT
 AS
@@ -189,7 +189,7 @@ BEGIN
 END;
 GO
 
--- Procedure: Delete Service
+
 CREATE OR ALTER PROCEDURE sp_Admin_DeleteService
     @ServiceID INT
 AS
@@ -206,7 +206,7 @@ BEGIN
 END;
 GO
 
--- Procedure: Delete Skill
+
 CREATE OR ALTER PROCEDURE sp_Admin_DeleteSkill
     @SkillID INT
 AS
@@ -223,7 +223,7 @@ BEGIN
 END;
 GO
 
--- Trigger: Prevent Admin from deleting their own account via direct SQL
+
 CREATE OR ALTER TRIGGER trg_PreventSelfAdminDelete
 ON Admin
 INSTEAD OF DELETE
