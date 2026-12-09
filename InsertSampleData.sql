@@ -1,5 +1,4 @@
 USE AIFreelanceServicesdb;
-GO
 
 INSERT INTO Freelancer
 (Freelancer_ID, Full_Name, Email, Password, Phone, Location, Experience_Years, Portfolio_URL, Registration_Date, Profile_Picture)
@@ -75,15 +74,25 @@ INSERT INTO Freelancer_Skill
 (Freelancer_Skill_ID, Freelancer_ID, Skill_ID, Years_of_Experience)
 VALUES
 (1, 1, 1, 3),
-(2, 2, 2, 5),
-(3, 3, 3, 2),
-(4, 4, 4, 4),
-(5, 5, 5, 6),
-(6, 6, 6, 3),
-(7, 7, 7, 7),
-(8, 8, 8, 2),
-(9, 9, 9, 5),
-(10, 10, 10, 4);
+(2, 1, 7, 2),
+(3, 2, 2, 5),
+(4, 2, 1, 3),
+(5, 2, 5, 2),
+(6, 3, 3, 2),
+(7, 3, 4, 2),
+(8, 4, 6, 4),
+(9, 4, 4, 3),
+(10, 5, 5, 6),
+(11, 5, 2, 4),
+(12, 6, 8, 3),
+(13, 7, 7, 7),
+(14, 7, 9, 4),
+(15, 8, 1, 2),
+(16, 8, 8, 2),
+(17, 9, 9, 3),
+(18, 9, 7, 4),
+(19, 10, 10, 4),
+(20, 10, 1, 2);
 
 INSERT INTO AI_Service
 (Service_ID, Service_Name, Service_Description, Service_Category)
@@ -108,24 +117,31 @@ VALUES
 (4, 4, 4, 50000.00),
 (5, 5, 5, 40000.00),
 (6, 6, 6, 35000.00),
-(7, 7, 7, 55000.00),
+(7, 7, 9, 55000.00),
 (8, 8, 8, 28000.00),
 (9, 9, 9, 20000.00),
-(10, 10, 10, 60000.00);
+(10, 10, 10, 60000.00),
+(11, 2, 1, 35000.00),
+(12, 2, 5, 38000.00),
+(13, 5, 2, 50000.00),
+(14, 4, 3, 38000.00),
+(15, 8, 6, 30000.00);
 
 INSERT INTO Project
 (Project_ID, Client_ID, Project_Title, Project_Description, Project_File, Budget, Start_Date, Deadline, Project_Status, Created_Date)
 VALUES
-(1, 1, 'AI Customer Support Chatbot', 'Develop an AI chatbot for customer support', 'chatbot.pdf', 30000, '2026-11-10', '2026-12-10', 'Completed', '2026-11-01'),
-(2, 2, 'Machine Learning Prediction', 'Create a predictive machine learning model', 'prediction.pdf', 50000, '2026-11-15', '2027-01-10', 'In Progress', '2026-11-05'),
-(3, 3, 'Business Data Analysis', 'Analyze business sales data', 'analysis.xlsx', 35000, '2026-11-20', '2026-12-25', 'Completed', '2026-11-08'),
-(4, 4, 'Image Recognition System', 'Build an image recognition application', 'images.zip', 60000, '2026-11-25', '2027-01-15', 'In Progress', '2026-11-12'),
-(5, 5, 'NLP Application', 'Develop a natural language processing system', 'nlp.pdf', 45000, '2026-12-01', '2027-01-20', 'In Progress', '2026-11-18'),
-(6, 6, 'AI Business Website', 'Develop an AI integrated website', 'website.pdf', 40000, '2026-12-05', '2027-01-25', 'In Progress', '2026-11-22'),
-(7, 7, 'Sales Prediction Dashboard', 'Create a sales prediction dashboard', 'sales.xlsx', 55000, '2026-12-10', '2027-01-28', 'In Progress', '2026-11-25'),
-(8, 8, 'Business Automation', 'Automate business processes using AI', 'automation.pdf', 32000, '2026-12-15', '2027-01-05', 'Cancelled', '2026-11-28'),
-(9, 9, 'Data Visualization System', 'Develop interactive data dashboards', 'dashboard.pdf', 25000, '2027-01-01', '2027-01-30', 'Open', '2026-12-01'),
-(10, 10, 'Generative AI Application', 'Build a generative AI application', 'generative.pdf', 65000, '2027-01-05', '2027-01-31', 'In Progress', '2026-12-05');
+(1, 1, 'AI Customer Support Chatbot', 'Develop an AI chatbot for customer support', 'chatbot.pdf', 30000, '2026-10-25', '2026-11-25', 'Completed', '2026-10-15'),
+(2, 2, 'Machine Learning Prediction', 'Create a predictive machine learning model', 'prediction.pdf', 50000, '2026-11-10', '2027-01-10', 'Completed', '2026-11-01'),
+(3, 3, 'Business Data Analysis', 'Analyze business sales data', 'analysis.xlsx', 35000, '2026-10-28', '2026-12-05', 'Completed', '2026-10-20'),
+(4, 4, 'Image Recognition System', 'Build an image recognition application', 'images.zip', 60000, '2026-11-01', '2026-12-15', 'Completed', '2026-10-25'),
+(5, 5, 'NLP Application', 'Develop a natural language processing system', 'nlp.pdf', 45000, '2026-11-05', '2026-12-20', 'Completed', '2026-10-28'),
+(6, 6, 'AI Business Website', 'Develop an AI integrated website', 'website.pdf', 40000, '2026-11-08', '2026-12-25', 'Completed', '2026-10-30'),
+(7, 7, 'Sales Prediction Dashboard', 'Create a sales prediction dashboard', 'sales.xlsx', 55000, '2026-11-12', '2027-01-15', 'In Progress', '2026-11-05'),
+(8, 8, 'Business Automation', 'Automate business processes using AI', 'automation.pdf', 32000, '2026-11-10', '2026-12-30', 'Cancelled', '2026-11-03'),
+(9, 9, 'Data Visualization System', 'Develop interactive data dashboards', 'dashboard.pdf', 25000, NULL, '2027-01-30', 'Open', '2026-12-01'),
+(10, 10, 'Generative AI Application', 'Build a generative AI application', 'generative.pdf', 65000, '2026-11-15', '2027-01-31', 'In Progress', '2026-11-08'),
+(11, 1, 'AI Recommendation Platform', 'Develop a personalised recommendation platform', 'recommendation.pdf', 70000, '2026-11-28', '2027-02-15', 'In Progress', '2026-11-20'),
+(12, 2, 'Customer Sentiment Analysis', 'Analyse customer feedback using AI', 'sentiment.pdf', 40000, NULL, '2027-02-20', 'Open', '2026-12-02');
 
 INSERT INTO Project_Requirement
 (Requirement_ID, Project_ID, Skill_ID, Requirement_Description, Required_Level)
@@ -138,75 +154,80 @@ VALUES
 (6, 6, 8, 'Web development knowledge', 'Intermediate'),
 (7, 7, 9, 'Data visualization skills', 'Advanced'),
 (8, 8, 1, 'Python automation skills', 'Intermediate'),
-(9, 9, 7, 'SQL database knowledge', 'Beginner'),
-(10, 10, 10, 'Generative AI experience', 'Expert');
+(9, 9, 9, 'Data visualization knowledge', 'Beginner'),
+(10, 10, 10, 'Generative AI experience', 'Advanced'),
+(11, 11, 2, 'Machine learning experience', 'Advanced'),
+(12, 12, 5, 'Natural language processing skills', 'Intermediate');
 
 INSERT INTO Proposal
 (Proposal_ID, Project_ID, Freelancer_ID, Proposed_Amount, Estimated_Duration, Proposal_Description, Proposal_File, Submission_Date, Proposal_Status)
 VALUES
-(1, 1, 1, 28000, 20, 'I can develop a customer support chatbot', 'proposal1.pdf', '2026-11-05', 'Accepted'),
-(2, 2, 2, 48000, 45, 'I can develop a machine learning prediction model', 'proposal2.pdf', '2026-11-10', 'Accepted'),
-(3, 3, 3, 32000, 25, 'I can perform detailed business data analysis', 'proposal3.pdf', '2026-11-15', 'Accepted'),
-(4, 4, 4, 55000, 50, 'I can build an image recognition system', 'proposal4.pdf', '2026-11-20', 'Accepted'),
-(5, 5, 5, 42000, 40, 'I can develop an NLP application', 'proposal5.pdf', '2026-12-01', 'Accepted'),
-(6, 6, 6, 38000, 35, 'I can create an AI integrated website', 'proposal6.pdf', '2026-12-10', 'Accepted'),
-(7, 7, 7, 52000, 50, 'I can develop a predictive sales dashboard', 'proposal7.pdf', '2026-12-15', 'Accepted'),
-(8, 8, 8, 30000, 30, 'I can automate business processes', 'proposal8.pdf', '2026-12-20', 'Accepted'),
-(9, 9, 9, 22000, 25, 'I can create interactive dashboards', 'proposal9.pdf', '2027-01-05', 'Pending'),
-(10, 10, 10, 62000, 55, 'I can build a generative AI application', 'proposal10.pdf', '2027-01-15', 'Accepted');
+(1, 1, 1, 28000, 20, 'I can develop a customer support chatbot', 'proposal1.pdf', '2026-10-18', 'Accepted'),
+(2, 2, 2, 48000, 45, 'I can develop a machine learning prediction model', 'proposal2.pdf', '2026-11-05', 'Accepted'),
+(3, 3, 3, 32000, 25, 'I can perform detailed business data analysis', 'proposal3.pdf', '2026-10-23', 'Accepted'),
+(4, 4, 4, 55000, 30, 'I can build an image recognition system', 'proposal4.pdf', '2026-10-28', 'Accepted'),
+(5, 5, 5, 42000, 30, 'I can develop an NLP application', 'proposal5.pdf', '2026-10-31', 'Accepted'),
+(6, 6, 6, 38000, 28, 'I can create an AI integrated website', 'proposal6.pdf', '2026-11-02', 'Accepted'),
+(7, 7, 7, 52000, 50, 'I can develop a predictive sales dashboard', 'proposal7.pdf', '2026-11-08', 'Accepted'),
+(8, 8, 8, 30000, 30, 'I can automate business processes', 'proposal8.pdf', '2026-11-06', 'Accepted'),
+(9, 9, 9, 22000, 25, 'I can create interactive dashboards', 'proposal9.pdf', '2026-12-03', 'Pending'),
+(10, 10, 10, 62000, 60, 'I can build a generative AI application', 'proposal10.pdf', '2026-11-11', 'Accepted'),
+(11, 11, 5, 65000, 60, 'I can develop an AI recommendation platform', 'proposal11.pdf', '2026-11-23', 'Accepted'),
+(12, 12, 2, 38000, 45, 'I can develop a customer sentiment analysis solution', 'proposal12.pdf', '2026-12-04', 'Pending');
 
 INSERT INTO Project_Assignment
 (Assignment_ID, Project_ID, Freelancer_ID, Proposal_ID, Assigned_Date, Assignment_Status)
 VALUES
-(1, 1, 1, 1, '2026-11-10', 'Completed'),
-(2, 2, 2, 2, '2026-11-15', 'Active'),
-(3, 3, 3, 3, '2026-11-20', 'Completed'),
-(4, 4, 4, 4, '2026-11-25', 'Active'),
-(5, 5, 5, 5, '2026-12-05', 'Active'),
-(6, 6, 6, 6, '2026-12-12', 'Active'),
-(7, 7, 7, 7, '2026-12-18', 'Active'),
-(8, 8, 8, 8, '2026-12-22', 'Cancelled'),
-(9, 9, 9, 9, '2027-01-10', 'Active'),
-(10, 10, 10, 10, '2027-01-18', 'Active');
+(1, 1, 1, 1, '2026-10-25', 'Completed'),
+(2, 2, 2, 2, '2026-11-10', 'Completed'),
+(3, 3, 3, 3, '2026-10-28', 'Completed'),
+(4, 4, 4, 4, '2026-11-01', 'Completed'),
+(5, 5, 5, 5, '2026-11-05', 'Completed'),
+(6, 6, 6, 6, '2026-11-08', 'Completed'),
+(7, 7, 7, 7, '2026-11-12', 'Active'),
+(8, 8, 8, 8, '2026-11-10', 'Cancelled'),
+(9, 10, 10, 10, '2026-11-15', 'Active'),
+(10, 11, 5, 11, '2026-11-28', 'Active');
 
 INSERT INTO Payment
 (Payment_ID, Assignment_ID, Amount, Payment_Date, Payment_Method, Payment_Status, Transaction_Reference)
 VALUES
-(1, 1, 28000, '2026-11-25', 'Bank Transfer', 'Completed', 'TXN001'),
-(2, 2, 48000, '2026-12-01', 'Credit Card', 'Completed', 'TXN002'),
-(3, 3, 32000, '2026-12-05', 'Bank Transfer', 'Completed', 'TXN003'),
-(4, 4, 55000, '2026-12-15', 'PayPal', 'Pending', 'TXN004'),
-(5, 5, 42000, '2026-12-20', 'Credit Card', 'Pending', 'TXN005'),
-(6, 6, 38000, '2026-12-28', 'Bank Transfer', 'Failed', 'TXN006'),
-(7, 7, 52000, '2027-01-05', 'PayPal', 'Pending', 'TXN007'),
-(8, 8, 30000, '2027-01-10', 'Bank Transfer', 'Refunded', 'TXN008'),
-(9, 9, 22000, '2027-01-20', 'Credit Card', 'Pending', 'TXN009'),
-(10, 10, 62000, '2027-01-25', 'Bank Transfer', 'Completed', 'TXN010');
+(1, 1, 28000, '2026-11-16', 'Bank Transfer', 'Completed', 'TXN001'),
+(2, 2, 48000, '2026-11-12', 'Credit Card', 'Completed', 'TXN002'),
+(3, 3, 32000, '2026-11-24', 'Bank Transfer', 'Completed', 'TXN003'),
+(4, 4, 55000, '2026-12-03', 'Bank Transfer', 'Completed', 'TXN004'),
+(5, 5, 42000, '2026-12-07', 'Credit Card', 'Completed', 'TXN005'),
+(6, 6, 38000, '2026-12-07', 'Bank Transfer', 'Completed', 'TXN006'),
+(7, 7, 26000, '2026-11-14', 'Bank Transfer', 'Completed', 'TXN007'),
+(8, 8, 15000, '2026-11-28', 'Bank Transfer', 'Refunded', 'TXN008'),
+(9, 9, 31000, '2026-11-17', 'Credit Card', 'Completed', 'TXN009'),
+(10, 10, 32500, '2026-11-30', 'Bank Transfer', 'Completed', 'TXN010');
 
 INSERT INTO Review
 (Review_ID, Assignment_ID, Reviewer_Type, Rating, Review_Comment, Review_Date)
 VALUES
-(1, 1, 'Client', 5, 'Excellent work and timely delivery', '2026-11-28'),
-(2, 2, 'Client', 4, 'Good progress and communication', '2026-12-05'),
-(3, 3, 'Client', 5, 'Very professional service', '2026-12-10'),
-(4, 4, 'Freelancer', 4, 'Client provided clear requirements', '2026-12-15'),
-(5, 5, 'Client', 5, 'Great technical knowledge', '2026-12-22'),
-(6, 6, 'Freelancer', 3, 'Some delays in communication', '2026-12-28'),
-(7, 7, 'Client', 4, 'Good quality of work', '2027-01-05'),
-(8, 8, 'Freelancer', 2, 'Project was cancelled unexpectedly', '2027-01-12'),
-(9, 9, 'Client', 5, 'Very satisfied with the service', '2027-01-22'),
-(10, 10, 'Freelancer', 5, 'Excellent client experience', '2027-01-29');
+(1, 1, 'Client', 5, 'Excellent work and timely delivery', '2026-11-17'),
+(2, 1, 'Freelancer', 5, 'The client provided clear requirements', '2026-11-18'),
+(3, 3, 'Client', 5, 'Very professional service', '2026-11-25'),
+(4, 3, 'Freelancer', 5, 'A smooth and professional experience', '2026-11-26'),
+(5, 4, 'Client', 4, 'Good quality and accurate results', '2026-12-04'),
+(6, 4, 'Freelancer', 5, 'Good communication throughout the project', '2026-12-05'),
+(7, 5, 'Client', 5, 'Great technical knowledge and delivery', '2026-12-08'),
+(8, 5, 'Freelancer', 4, 'A positive project experience', '2026-12-08'),
+(9, 6, 'Freelancer', 5, 'The client provided helpful feedback', '2026-12-08'),
+(10, 6, 'Client', 5, 'The completed website met our expectations', '2026-12-09');
 
 INSERT INTO Complaint
 (Complaint_ID, Assignment_ID, Raised_By, Complaint_Description, Complaint_Date, Complaint_Status, Admin_ID)
 VALUES
-(1, 1, 'Client', 'Minor delay in project delivery', '2026-11-29', 'Resolved', 1),
-(2, 2, 'Freelancer', 'Client has delayed feedback', '2026-12-03', 'Under Review', 2),
-(3, 3, 'Client', 'Requested additional modifications', '2026-12-08', 'Resolved', 3),
-(4, 4, 'Freelancer', 'Client has not provided required files', '2026-12-14', 'Pending', NULL),
-(5, 5, 'Client', 'Some project requirements were not fulfilled', '2026-12-21', 'Under Review', 4),
-(6, 6, 'Freelancer', 'Payment has not been received', '2026-12-29', 'Pending', NULL),
-(7, 7, 'Client', 'Project progress is slower than expected', '2027-01-08', 'Resolved', 5),
-(8, 8, 'Freelancer', 'Client cancelled the project unexpectedly', '2027-01-15', 'Rejected', 6),
-(9, 9, 'Client', 'Dashboard contains some errors', '2027-01-25', 'Pending', NULL),
-(10, 10, 'Freelancer', 'Additional work was requested outside the agreement', '2027-01-31', 'Under Review', 7);
+(1, 1, 'Freelancer', 'Client requested a minor change to the chatbot greeting messages after approval', '2026-11-05', 'Resolved', 1),
+(2, 2, 'Freelancer', 'Client has delayed feedback on the prediction model', '2026-12-03', 'Under Review', 2),
+(3, 3, 'Client', 'Requested additional modifications to the data analysis report', '2026-11-12', 'Resolved', 3),
+(4, 4, 'Freelancer', 'Client requested changes beyond the original image recognition scope', '2026-11-15', 'Resolved', 4),
+(5, 5, 'Client', 'Some NLP application requirements needed clarification', '2026-11-14', 'Resolved', 5),
+(6, 6, 'Freelancer', 'Additional information was needed from the website client', '2026-11-18', 'Resolved', 6),
+(7, 7, 'Client', 'Sales dashboard progress is slower than expected', '2026-12-05', 'Under Review', 7),
+(8, 8, 'Freelancer', 'The business automation project was cancelled before completion', '2026-11-26', 'Resolved', 8),
+(9, 9, 'Client', 'The generative AI prototype has produced inaccurate outputs', '2026-12-04', 'Pending', NULL),
+(10, 10, 'Freelancer', 'Additional work was requested for the recommendation platform outside the original agreement', '2026-12-06', 'Under Review', 9);
+
