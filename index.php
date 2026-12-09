@@ -543,7 +543,7 @@
                     Develop intelligent models that learn from
                     data and support better decision-making.
                 </p>
-                <a href="auth/register.php">Explore Services →</a>
+                <a href="../register.php">Explore Services →</a>
             </div>
 
             <div class="service-card">
@@ -553,7 +553,7 @@
                     Build advanced neural networks for
                     complex prediction and recognition tasks.
                 </p>
-                <a href="auth/register.php">Explore Services →</a>
+                <a href="../register.php">Explore Services →</a>
             </div>
 
             <div class="service-card">
@@ -563,7 +563,7 @@
                     Create chatbots, language models,
                     text analysis and intelligent assistants.
                 </p>
-                <a href="auth/register.php">Explore Services →</a>
+                <a href="../register.php">Explore Services →</a>
             </div>
 
             <div class="service-card">
@@ -573,7 +573,7 @@
                     Develop image recognition, object detection
                     and visual intelligence solutions.
                 </p>
-                <a href="auth/register.php">Explore Services →</a>
+                <a href="../register.php">Explore Services →</a>
             </div>
 
             <div class="service-card">
@@ -583,7 +583,7 @@
                     Build AI-powered applications for
                     content generation and automation.
                 </p>
-                <a href="auth/register.php">Explore Services →</a>
+                <a href="../register.php">Explore Services →</a>
             </div>
 
             <div class="service-card">
@@ -593,7 +593,7 @@
                     Transform raw data into meaningful
                     insights using advanced analytics.
                 </p>
-                <a href="auth/register.php">Explore Services →</a>
+                <a href="../register.php">Explore Services →</a>
             </div>
 
         </div>
