@@ -58,7 +58,7 @@ CREATE TABLE Freelancer_Skill (
     Years_of_Experience INT DEFAULT 0,
 
     FOREIGN KEY (Freelancer_ID) REFERENCES Freelancer(Freelancer_ID),
-    FOREIGN KEY (Skill_ID) REFERENCES AI_Skill(Skill_ID),
+    FOREIGN KEY (Skill_ID) REFERENCES AI_Skill(Skill_ID)
 );
 
 CREATE TABLE AI_Service (
@@ -75,7 +75,7 @@ CREATE TABLE Freelancer_Service (
     Service_Price DECIMAL(10,2) NOT NULL,
 
     FOREIGN KEY (Freelancer_ID) REFERENCES Freelancer(Freelancer_ID),
-    FOREIGN KEY (Service_ID) REFERENCES AI_Service(Service_ID),
+    FOREIGN KEY (Service_ID) REFERENCES AI_Service(Service_ID)
 );
 
 CREATE TABLE Project (
@@ -128,7 +128,7 @@ CREATE TABLE Proposal (
     Proposal_Status VARCHAR(20) DEFAULT 'Pending',
 
     FOREIGN KEY (Project_ID) REFERENCES Project(Project_ID),
-    FOREIGN KEY (Freelancer_ID)REFERENCES Freelancer(Freelancer_ID),
+    FOREIGN KEY (Freelancer_ID) REFERENCES Freelancer(Freelancer_ID),
 
     UNIQUE (Project_ID, Freelancer_ID),
 
