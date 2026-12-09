@@ -1,0 +1,949 @@
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7f5;
+    color: #26352d;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #17251f;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 18px;
+    overflow-y: auto;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.logo span {
+    color: #2eb872;
+}
+
+.sidebar a {
+    display: block;
+    color: #ddd;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #2eb872;
+    color: white;
+}
+
+
+/* MAIN CONTENT */
+
+.main {
+    margin-left: 230px;
+    padding: 30px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.topbar p {
+    color: #777;
+    margin-top: 8px;
+}
+
+
+/* PROFILE DISPLAY */
+
+.profile {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 8px #0000000a;
+}
+
+.profile-picture {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #2eb872;
+}
+
+.profile-details {
+    text-align: left;
+}
+
+.profile-details strong {
+    color: #26352d;
+}
+
+.profile-details p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #777;
+}
+
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.card,
+.section,
+.summary-card,
+.form-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #0000000a;
+}
+
+.card {
+    border-left: 4px solid #2eb872;
+}
+
+.card p,
+.summary-card p {
+    color: #777;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.card h2 {
+    color: #23965c;
+    font-size: 28px;
+}
+
+.summary-card {
+    width: 250px;
+    margin-bottom: 25px;
+}
+
+.summary-card h2 {
+    color: #23965c;
+    font-size: 30px;
+}
+
+.section h3 {
+    margin-bottom: 20px;
+}
+
+
+/* TABLES */
+
+.table-container,
+.table-wrap {
+    overflow-x: auto;
+}
+
+.section table,
+.table-container table,
+.table-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+th {
+    color: #777;
+    background: #f8faf8;
+}
+
+td {
+    color: #536159;
+}
+
+.table-container table {
+    min-width: 550px;
+}
+
+.table-wrap table {
+    min-width: 750px;
+}
+
+
+/* STATUS LABELS */
+
+.status {
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.status.open {
+    background: #e5f7ed;
+    color: #218653;
+}
+
+.status.in-progress,
+.status.progress,
+.status.pending {
+    background: #fff3d9;
+    color: #a66a00;
+}
+
+.status.completed,
+.status.accepted {
+    background: #e5edff;
+    color: #315db5;
+}
+
+.status.cancelled,
+.status.rejected,
+.status.failed {
+    background: #fdeaea;
+    color: #c0392b;
+}
+
+.status.withdrawn,
+.status.refunded {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+
+/* EMPTY MESSAGES */
+
+.empty-message,
+.no-projects {
+    text-align: center;
+    padding: 35px;
+    color: #777;
+}
+
+
+/* BUTTONS AND LINKS */
+
+.post-btn,
+.review-btn,
+.submit-btn,
+.btn {
+    display: inline-block;
+    background: #2eb872;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.post-btn:hover,
+.review-btn:hover,
+.submit-btn:hover,
+.btn:hover {
+    background: #218653;
+}
+
+.review-btn,
+.post-btn {
+    white-space: nowrap;
+}
+
+.back-link {
+    display: inline-block;
+    color: #218653;
+    margin-bottom: 20px;
+}
+
+.file-link {
+    color: #218653;
+}
+
+.file-link:hover {
+    text-decoration: underline;
+}
+
+
+/* PROPOSAL ACTION BUTTONS */
+
+.action-cell {
+    min-width: 130px;
+    white-space: nowrap;
+}
+
+.proposal-action-form {
+    display: inline-block;
+    margin: 3px 2px;
+}
+
+.accept-btn,
+.reject-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.accept-btn {
+    background: #2eb872;
+    color: white;
+}
+
+.accept-btn:hover {
+    background: #218653;
+}
+
+.reject-btn {
+    background: #fdeaea;
+    color: #c0392b;
+}
+
+.reject-btn:hover {
+    background: #c0392b;
+    color: white;
+}
+
+.no-action {
+    color: #999;
+    font-size: 12px;
+}
+
+
+/* PROJECT PAGE */
+
+.description {
+    max-width: 250px;
+    line-height: 1.5;
+}
+
+
+/* POST PROJECT FORM */
+
+.form-section {
+    max-width: 850px;
+    padding: 30px;
+}
+
+.form-section h2 {
+    margin-bottom: 10px;
+}
+
+.form-section > p {
+    margin-bottom: 20px;
+    color: #777;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2eb872;
+}
+
+.date-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.message {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    background: #e5f7ed;
+    color: #218653;
+}
+
+
+/* PROFILE EDIT PAGE */
+
+.picture-section {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.picture-section .profile-picture {
+    width: 110px;
+    height: 110px;
+    border: 3px solid #2eb872;
+}
+
+.picture-info p {
+    color: #777;
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+.picture-info input {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-grid .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-grid .full {
+    grid-column: span 2;
+}
+
+.form-grid textarea {
+    min-height: 90px;
+}
+
+.date-field {
+    background: #f4f7f5;
+}
+
+.success {
+    background: #e5f7ed;
+    color: #218653;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.error {
+    background: #fdeaea;
+    color: #c0392b;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+
+/* REVIEWS */
+
+.rating {
+    color: #d99a19;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.review-type {
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    background: #e5f7ed;
+    color: #218653;
+}
+
+
+/* DASHBOARD */
+
+.content {
+    display: grid;
+    gap: 20px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .sidebar {
+        width: 180px;
+    }
+
+    .main {
+        margin-left: 180px;
+        padding: 20px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .date-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid .full {
+        grid-column: span 1;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-card {
+        width: 100%;
+    }
+
+    .picture-section {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .action-cell {
+        min-width: 110px;
+    }
+
+}
+
+/*payment*/
+        .payment-summary {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 30px;
+        }
+
+        .payment-summary .card h2 {
+            font-size: 25px;
+        }
+
+        .payment-action {
+            min-width: 180px;
+        }
+
+        .payment-form {
+            margin-top: 10px;
+            padding: 12px;
+            background: #f8faf8;
+            border: 1px solid #e5eee8;
+            border-radius: 8px;
+        }
+
+        .payment-form label {
+            display: block;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 6px;
+            color: #536159;
+        }
+
+        .payment-form select,
+        .payment-form input {
+            width: 100%;
+            padding: 9px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            font-size: 13px;
+        }
+
+        .payment-form button {
+            width: 100%;
+            padding: 10px;
+            background: #2eb872;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .payment-form button:hover {
+            background: #218653;
+        }
+
+        .payment-note {
+            color: #777;
+            font-size: 12px;
+            margin-top: 6px;
+            line-height: 1.5;
+        }
+
+        .reference {
+            font-size: 12px;
+            color: #777;
+        }
+
+        .amount {
+            font-weight: bold;
+            color: #23965c;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 900px) {
+            .payment-summary {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .payment-summary {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /*find-freelancer*/
+
+        .search-section {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .search-form {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .search-form input,
+        .search-form select {
+            padding: 11px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            flex: 1;
+            min-width: 180px;
+        }
+
+        .search-form button {
+            padding: 11px 22px;
+            border: none;
+            border-radius: 6px;
+            background: #2671ea;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .search-form button:hover {
+            background: #185bc4;
+        }
+
+        .freelancer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 20px;
+        }
+
+        .freelancer-card {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .freelancer-heading {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 15px;
+        }
+
+        .freelancer-picture {
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .freelancer-heading h3 {
+            margin: 0 0 5px;
+        }
+
+        .freelancer-heading p {
+            margin: 0;
+            color: #777;
+            font-size: 13px;
+        }
+
+        .freelancer-info {
+            margin: 12px 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-top: 12px;
+        }
+
+        .skill-tag {
+            background: #eef3ff;
+            color: #2671ea;
+            padding: 6px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+        }
+
+        .portfolio-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: #2671ea;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .portfolio-link:hover {
+            text-decoration: underline;
+        }
+
+        .empty-message {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            color: #777;
+        }
+
+        .results-count {
+            margin-bottom: 18px;
+            color: #666;
+        }
+        
+        /* Portfolio Modal */
+
+        .portfolio-modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .portfolio-modal.active {
+            display: flex;
+        }
+
+        .portfolio-modal-content {
+            background: white;
+            width: 90%;
+            max-width: 1100px;
+            height: 85vh;
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .portfolio-modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .portfolio-modal-header h3 {
+            margin: 0;
+        }
+
+        .portfolio-close {
+            border: none;
+            background: #e74c3c;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .portfolio-frame {
+            width: 100%;
+            flex: 1;
+            border: none;
+        }
+
+        .portfolio-message {
+            padding: 25px;
+            text-align: center;
+            display: none;
+        }
+
+        .portfolio-message a {
+            color: #2671ea;
+        }
+
+        .portfolio-link {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 9px 15px;
+            background: #2671ea;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .portfolio-link:hover {
+            background: #185ac0;
+        }
+
+        body.modal-open {
+            overflow: hidden;
+        }
+
+        /*review form*/
+                .review-form {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 700px;
+            box-shadow: 0 2px 8px #0000000a;
+        }
+
+        .review-form label {
+            display: block;
+            margin: 18px 0 8px;
+            font-weight: 600;
+        }
+
+        .review-form select,
+        .review-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        .review-form textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .review-form button {
+            margin-top: 20px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 6px;
+            background: #2671ea;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .review-form button:hover {
+            background: #185ac0;
+        }
+
+        .review-message {
+            padding: 12px 15px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        .review-message.error {
+            background: #ffe8e8;
+            color: #b42318;
+        }
+
+        .empty-message {
+            margin-top: 20px;
+        }
